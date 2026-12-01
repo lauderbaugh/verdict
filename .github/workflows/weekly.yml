@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # The PAT must be on the checkout too, or the later push uses
           # the default token and the commit is not user activity.
@@ -27,7 +27,7 @@ jobs:
           # a stale base and the push is rejected non-fast-forward.
           fetch-depth: 0
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
 
